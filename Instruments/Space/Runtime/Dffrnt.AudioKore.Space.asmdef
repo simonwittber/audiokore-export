@@ -1,0 +1,20 @@
+{
+    "name": "Dffrnt.AudioKore.Space",
+    "rootNamespace": "Dffrnt.AudioKore",
+    "references": [
+        "Dffrnt.AudioKore.Runtime",
+        "Dffrnt.AudioKore.Dsp",
+        "Unity.Burst",
+        "Unity.Collections",
+        "Unity.Mathematics"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

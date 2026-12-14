@@ -1,0 +1,8 @@
+root = true
+
+[*.{cs,vb}]
+dotnet_diagnostic.RS1025.severity = none
+dotnet_diagnostic.RS1032.severity = none
+dotnet_diagnostic.RS1036.severity = none
+dotnet_diagnostic.RS2008.severity = none
+dotnet_diagnostic.SA0001.severity = none

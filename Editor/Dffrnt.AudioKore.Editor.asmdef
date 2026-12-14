@@ -1,0 +1,22 @@
+{
+    "name": "Dffrnt.AudioKore.Editor",
+    "rootNamespace": "Dffrnt.AudioKore.Editor",
+    "references": [
+        "Dffrnt.AudioKore.Runtime",
+        "Dffrnt.AudioKore.Dsp",
+        "Dffrnt.AudioKore.Space",
+        "Unity.Collections",
+        "Unity.Mathematics"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

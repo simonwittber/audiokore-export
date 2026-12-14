@@ -1,0 +1,628 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b70ea24208518ff43a01c5a722db5cae, type: 3}
+  m_Name: Space Settings
+  m_EditorClassIdentifier: Dffrnt.AudioKore.Space::Dffrnt.AudioKore.SpaceSettings
+  clips:
+  - {fileID: 8300000, guid: 7d50e9d5997d8294994e07f1577bda97, type: 3}
+  - {fileID: 8300000, guid: e2fc0b484948ef94fa64daa603c18c75, type: 3}
+  - {fileID: 8300000, guid: 5cbb4d434cb8a1246b3840fad7c15e7c, type: 3}
+  - {fileID: 8300000, guid: 7c2c0014043a144429e25e867dd60460, type: 3}
+  parameters:
+    clock:
+      bpm:
+        value: 84.93031
+        depth: 0.644
+        rate: 0.02344557
+        type: 5
+      beatsPerBar: 4
+      subdivision: 3
+      playing: 1
+    fadeBeats: 0
+    engineA:
+      bypass: 1
+      gateClosed: 0
+      solo: 0
+      fade: 0
+      overlap: 224.41103
+      lengthMs: 193.49988
+      lengthSpreadOctaves: 0.16
+      speed: 1
+      sub: 0.017
+      thicken: 0
+      glideMs: 177.9
+      jitterMs: 39
+      reverseProbability: 0
+      windowShape: 0.01
+      amplitude: 0.907
+      amplitudeSpreadDb: 1.84
+      chord:
+        active: 0
+        notes: 0
+        velocity: 0
+        root: 0
+        scale: 0
+      chordLfo:
+        bypass: 0
+        subdivision: 0
+        dwellSteps: 4
+        fadeSteps: 1
+        order: 0
+        transpose: 0
+        mutationChance: 0.506
+        markovStrength: 0.405
+        chord1:
+          active: 7
+          notes: 4407356
+          velocity: 6579300
+          root: 0
+          scale: 0
+        chord2:
+          active: 7
+          notes: 4670272
+          velocity: 6579300
+          root: 0
+          scale: 0
+        chord3:
+          active: 7
+          notes: 3949889
+          velocity: 6579300
+          root: 0
+          scale: 0
+        chord4:
+          active: 7
+          notes: 4538686
+          velocity: 6579300
+          root: 0
+          scale: 0
+        chord5:
+          active: 7
+          notes: 4209733
+          velocity: 6579300
+          root: 0
+          scale: 0
+        chord6:
+          active: 7
+          notes: 3949889
+          velocity: 6579300
+          root: 0
+          scale: 0
+        chord7:
+          active: 7
+          notes: 4081475
+          velocity: 6579300
+          root: 0
+          scale: 0
+        chord8:
+          active: 7
+          notes: 4407356
+          velocity: 6579300
+          root: 0
+          scale: 0
+      points:
+        p0:
+          enabled: 1
+          noteMode: 2
+          autoCutoffMode: 0
+          mode: 0
+          resonanceQ: 0.05
+          cutoff:
+            value: 3146.046
+            depth: 0
+            rate: 0.00009999999
+            type: 0
+          pan:
+            value: 0
+            depth: 0.755
+            rate: 0.01896792
+            type: 0
+          position:
+            value: 0.27578002
+            depth: 0.344
+            rate: 0.002137939
+            type: 0
+          speed: 1
+          noise: 0.05
+          amplitude: 0.577
+        p1:
+          enabled: 1
+          noteMode: 2
+          autoCutoffMode: 1
+          mode: 0
+          resonanceQ: 1.63
+          cutoff:
+            value: 665.30786
+            depth: 0.47
+            rate: 0.029288977
+            type: 0
+          pan:
+            value: 0
+            depth: 0.351
+            rate: 0.002670783
+            type: 0
+          position:
+            value: 0.48069805
+            depth: 0.433
+            rate: 0.0018628098
+            type: 0
+          speed: 1
+          noise: 0.14
+          amplitude: 0.465
+        p2:
+          enabled: 1
+          noteMode: 3
+          autoCutoffMode: 0
+          mode: 0
+          resonanceQ: 10.34
+          cutoff:
+            value: 1294.7858
+            depth: 0
+            rate: 0
+            type: 0
+          pan:
+            value: -0.035
+            depth: 0.32
+            rate: 0.16130058
+            type: 0
+          position:
+            value: 0.37466952
+            depth: 0.217
+            rate: 0.007079915
+            type: 0
+          speed: 0.25
+          noise: 0.07
+          amplitude: 0.631
+        p3:
+          enabled: 1
+          noteMode: 0
+          autoCutoffMode: 0
+          mode: 0
+          resonanceQ: 0.05
+          cutoff:
+            value: 3598.4387
+            depth: 0
+            rate: 0
+            type: 0
+          pan:
+            value: 0
+            depth: 0
+            rate: 0
+            type: 0
+          position:
+            value: 0.821
+            depth: 0.505
+            rate: 0.00096569664
+            type: 4
+          speed: 1
+          noise: 0.1
+          amplitude: 0.811
+      vectorX:
+        value: 0.5277786
+        depth: 0.815
+        rate: 0.0061037866
+        type: 0
+      vectorY:
+        value: 0.4351849
+        depth: 0.894
+        rate: 0.014248334
+        type: 0
+    engineB:
+      bypass: 1
+      gateClosed: 0
+      solo: 0
+      fade: 1
+      overlap: 112.986
+      lengthMs: 245.59927
+      lengthSpreadOctaves: 0.25
+      speed: 1
+      sub: 0
+      thicken: 0.061
+      glideMs: 243.6
+      jitterMs: 50
+      reverseProbability: 0
+      windowShape: 0
+      amplitude: 0.867
+      amplitudeSpreadDb: 0
+      chord:
+        active: 0
+        notes: 0
+        velocity: 0
+        root: 0
+        scale: 0
+      chordLfo:
+        bypass: 0
+        subdivision: 0
+        dwellSteps: 4
+        fadeSteps: 3
+        order: 0
+        transpose: 0
+        mutationChance: 0
+        markovStrength: 0
+        chord1:
+          active: 7
+          notes: 4407356
+          velocity: 6579300
+          root: 0
+          scale: 0
+        chord2:
+          active: 15
+          notes: 809516101
+          velocity: 1684300900
+          root: 0
+          scale: 0
+        chord3:
+          active: 0
+          notes: 0
+          velocity: 0
+          root: 0
+          scale: 0
+        chord4:
+          active: 0
+          notes: 0
+          velocity: 0
+          root: 0
+          scale: 0
+        chord5:
+          active: 0
+          notes: 0
+          velocity: 0
+          root: 0
+          scale: 0
+        chord6:
+          active: 0
+          notes: 0
+          velocity: 0
+          root: 0
+          scale: 0
+        chord7:
+          active: 0
+          notes: 0
+          velocity: 0
+          root: 0
+          scale: 0
+        chord8:
+          active: 0
+          notes: 0
+          velocity: 0
+          root: 0
+          scale: 0
+      points:
+        p0:
+          enabled: 1
+          noteMode: 1
+          autoCutoffMode: 1
+          mode: 0
+          resonanceQ: 4.53
+          cutoff:
+            value: 1675.4862
+            depth: 1.56
+            rate: 0.0029070673
+            type: 0
+          pan:
+            value: 0
+            depth: 0
+            rate: 0
+            type: 0
+          position:
+            value: 0.28926498
+            depth: 0.665
+            rate: 0.0017666811
+            type: 2
+          speed: 1
+          noise: 0.09
+          amplitude: 0.872
+        p1:
+          enabled: 1
+          noteMode: 0
+          autoCutoffMode: 0
+          mode: 0
+          resonanceQ: 0.707
+          cutoff:
+            value: 716.396
+            depth: 0
+            rate: 0
+            type: 0
+          pan:
+            value: 0
+            depth: 0
+            rate: 0
+            type: 0
+          position:
+            value: 0.025118986
+            depth: 0
+            rate: 0
+            type: 0
+          speed: 1
+          noise: 0.14
+          amplitude: 0.885
+        p2:
+          enabled: 1
+          noteMode: 3
+          autoCutoffMode: 0
+          mode: 0
+          resonanceQ: 9.75
+          cutoff:
+            value: 1425.5016
+            depth: 0.96
+            rate: 0.010590255
+            type: 0
+          pan:
+            value: 0
+            depth: 0
+            rate: 0
+            type: 0
+          position:
+            value: 0.13670017
+            depth: 0
+            rate: 0
+            type: 0
+          speed: 1
+          noise: 0.08
+          amplitude: 0.789
+        p3:
+          enabled: 1
+          noteMode: 2
+          autoCutoffMode: 0
+          mode: 0
+          resonanceQ: 2.61
+          cutoff:
+            value: 179.97435
+            depth: 0
+            rate: 0
+            type: 0
+          pan:
+            value: 0
+            depth: 0
+            rate: 0
+            type: 0
+          position:
+            value: 0.721
+            depth: 0
+            rate: 0
+            type: 0
+          speed: 1
+          noise: 0
+          amplitude: 0.864
+      vectorX:
+        value: 0.482
+        depth: 0.803
+        rate: 0.019169983
+        type: 4
+      vectorY:
+        value: 0.485
+        depth: 0.898
+        rate: 0.053017534
+        type: 0
+    arp:
+      bypass: 0
+      subdivision: 3
+      direction: 2
+      velocity: 0.874
+      transpose: 0
+      gate: 29
+      duck: 0.288
+      octaves: 0
+    voiceEngine: 2
+    engineC:
+      bypass: 0
+      solo: 0
+      fade: 0
+      transpose: 0
+      position:
+        value: 0.5636556
+        depth: 0.422
+        rate: 0.01081709
+        type: 0
+      mode: 0
+      resonanceQ: 0.1
+      cutoffFromNote: 0
+      cutoff:
+        value: 1574.5314
+        depth: 1
+        rate: 0.033972934
+        type: 0
+      speed: 1
+      lengthScale: 0.182
+      reverseProbability: 0
+      windowShape: 0
+      count: 2.64
+      jitterMs: 56
+      pan:
+        value: 0
+        depth: 0.494
+        rate: 0.00027656526
+        type: 4
+      delay:
+        bypass: 1
+        delayMs: 33
+        feedback: 0.901
+        damping: 0.3
+        pingPong: 1
+        mix: 0.797
+      amplitude: 0.573
+      vca:
+        attackSeconds: 2.3
+        decaySeconds: 3.1
+        sustainLevel: 0.41
+        releaseSeconds: 2
+        curve: 0.52
+    engineD:
+      bypass: 1
+      solo: 0
+      fade: 0
+      transpose: 0
+      amplitude: 0.74
+      decaySeconds:
+        value: 2.2185853
+        depth: 2
+        rate: 0.05190573
+        type: 1
+      mode: 0
+      resonanceQ: 2.3
+      cutoffFromNote: 1
+      cutoff:
+        value: 2006.3694
+        depth: 1.185
+        rate: 0.04199273
+        type: 0
+      brightness:
+        value: 5141.667
+        depth: 1.16
+        rate: 0.071330816
+        type: 0
+      pluckPosition: 0.204
+      excitation: 1
+      inharmonicity: 0.57
+      unisonDetune: 13
+      jitter: 13.3
+      sympathy: 0.51
+    engineE:
+      bypass: 0
+      solo: 0
+      fade: 0
+      chord:
+        active: 0
+        notes: 0
+        velocity: 0
+        root: 0
+        scale: 0
+      amplitude: 0.743
+      env:
+        attackSeconds: 4
+        decaySeconds: 4
+        sustainLevel: 0.83
+        releaseSeconds: 10
+        curve: 0
+      osc:
+        wave: 0
+      filter:
+        bypass: 0
+        mode: 0
+        cutoffHz: 0
+        resonanceQ: 0
+      cutoffFromNote: 0
+    voiceDelay:
+      bypass: 0
+      delayMs: 508
+      feedback: 0.782
+      damping: 0.299
+      pingPong: 0.597
+      mix: 0.18
+    voiceDistortion:
+      bypass: 0
+      drive: 12.9
+      shape: 1
+      outputGain: 0.104
+      mix: 0.931
+    slicer:
+      bypass: 0
+      solo: 0
+      fade: 0
+      slicer:
+        sliceMode: 0
+        sliceCount: 18
+        pitchSemitones: 3
+        rate: 1
+        amplitude: 0
+        attackMs: 11.1
+        releaseMs: 34.3
+        loop: 0
+        retrigger: 0
+        direction: 0
+      subdivision: 4
+      patternCount: 2
+      pattern1:
+        order: 3
+        restCount: 0
+        seed: 1572103788
+      pattern2:
+        order: 3
+        restCount: 0
+        seed: 1628500064
+      pattern3:
+        order: 0
+        restCount: 0
+        seed: 0
+      pattern4:
+        order: 0
+        restCount: 0
+        seed: 0
+      toneFilter:
+        bypass: 0
+        mode: 0
+        cutoffHz: 19999.992
+        resonanceQ: 1
+      reverbSend: 0.144
+      duck: 0.775
+      duckReleaseMs: 127
+    effectsBypass: 0
+    engineMix:
+      value: 0.506
+      depth: 1
+      rate: 0.006786093
+      type: 5
+    crossover:
+      bypass: 0
+      loMidHz: 250
+      midHiHz: 4000
+    bandLevels:
+      x: 1.6
+      y: 0.78
+      z: 1.52
+    bandReverbSends:
+      x: 0
+      y: 0.722
+      z: 1
+    limiter:
+      bypass: 0
+      ceilingDb: -9.24
+      releaseMs: 50
+      driveDb: 4.2
+      lookaheadMs: 10
+    eq:
+      bypass: 0
+      low:
+        type: 2
+        frequencyHz: 36.846996
+        gainDb: -3.666672
+        q: 0
+      lowMid:
+        type: 1
+        frequencyHz: 139.85924
+        gainDb: 1.3333282
+        q: 0
+      highMid:
+        type: 1
+        frequencyHz: 928.3193
+        gainDb: 1.9999849
+        q: 0
+      high:
+        type: 3
+        frequencyHz: 5114.441
+        gainDb: 0.9999844
+        q: 0
+    reverb:
+      bypass: 0
+      machine: 5
+      size: 2.31
+      decay: 0.571
+      damping: 0.546
+      modulation: 0.601
+      drive: 0.88
+      shimmer: 0.694
+      width: 1
+      mix: 1
+      preDelayMs: 47
+      freeze: 0
+      beep: 57
+  presets: []
+  m_Initialized: 1

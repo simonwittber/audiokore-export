@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="Dffrnt.AudioKore.Dsp.csproj" />
+  <Project Path="Dffrnt.AudioKore.Space.csproj" />
+  <Project Path="Dffrnt.AudioKore.Editor.csproj" />
+  <Project Path="Dffrnt.AudioKore.Tests.Editor.csproj" />
+  <Project Path="Dffrnt.AudioKore.Runtime.csproj" />
+</Solution>

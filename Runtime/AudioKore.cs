@@ -1,0 +1,3 @@
+namespace Dffrnt.AudioKore
+{
+}

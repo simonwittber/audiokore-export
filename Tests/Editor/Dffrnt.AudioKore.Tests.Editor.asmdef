@@ -1,0 +1,30 @@
+{
+    "name": "Dffrnt.AudioKore.Tests.Editor",
+    "rootNamespace": "Dffrnt.AudioKore.Tests",
+    "references": [
+        "Dffrnt.AudioKore.Runtime",
+        "Dffrnt.AudioKore.Dsp",
+        "Dffrnt.AudioKore.Editor",
+        "Dffrnt.AudioKore.Space",
+        "Unity.Burst",
+        "Unity.Collections",
+        "Unity.Mathematics",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

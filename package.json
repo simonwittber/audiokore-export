@@ -1,0 +1,11 @@
+{
+    "name": "com.dffrnt.audiokore",
+    "displayName": "Dffrnt AudioKore",
+    "version": "0.0.1",
+    "description": "Compose audio engines and instruments from reusable DSP nodes with a small, restrictive graph-building DSL. Self-contained: DSP dependencies are copied in rather than referenced, so this package owns its own vocabulary. Feed-forward DAG, Burst-compiled block kernel, tagged-union node dispatch.",
+    "dependencies": {
+        "com.unity.burst": "2.0.0",
+        "com.unity.collections": "6.6.0",
+        "com.unity.mathematics": "1.4.0"
+    }
+}
